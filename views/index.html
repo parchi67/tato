@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Margarita Ink — Tatuajes & Citas</title>
+  <meta name="description" content="Estudio de tatuajes: arte personalizado, higiene profesional y citas online." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Swiper CSS -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+/>
+
+   <style>
+
+ 
+ body {
+      background: #131212;
+      color: #fff;
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .studio-header {
+      margin: 50px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .studio-name {
+      font-family: 'Permanent Marker', cursive;
+      font-size: 60px;
+      color: #e11d48;
+      text-shadow: 3px 3px 0 #000, 6px 6px 0 rgba(0,0,0,0.3);
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .studio-name i {
+      font-size: 50px;
+      color: #ff7f50;
+      text-shadow: 2px 2px #000;
+    }
+
+    .tagline {
+      font-family: 'Shadows Into Light', cursive;
+      font-size: 28px;
+      color: #ff7f50;
+      text-shadow: 1px 1px #000;
+      margin-top: 10px;
+    }
+    .hero-carousel {
+  width: 100vw;       /* ancho completo */
+  height: 100vh;      /* alto completo de la pantalla */
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-carousel .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+:root{
+  --bg:#0c0c0d;
+  --fg:#f5f5f7;
+  --muted:#a1a1aa;
+  --primary:#e11d48;
+  --card:#141417;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Montserrat', sans-serif;
+  background: #494997;
+  color: var(--fg);
+  overflow-x: hidden; /* evita scroll horizontal */
+}
+
+/* ---- Franja de navegación completa ---- */
+.nav-bg {
+  width: 100vw;       /* ancho total de la ventana */
+  position: relative;  /* para que esté encima de otros elementos */
+  left: 0;             /* aseguramos que empieza desde la izquierda */
+  background: rgba(181, 112, 21, 0.6); /* color marrón */
+  padding: 16px 0;
+  z-index: 10;
+}
+
+.header-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(145deg,#111,#1b1b1f);
+  display: grid;
+  place-items: center;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+nav {
+  display:flex; 
+  gap:6px; 
+}
+
+.pill {
+  padding:10px 14px;
+  border:1px solid #26262b;
+  border-radius:999px;
+  background:#121216;
+  color:var(--fg);
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.pill:hover {
+  background:var(--primary);
+  color:#fff;
+}
+
+/* ---- Hero imagen completa ---- */
+.hero-image-full {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-image-full img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.7);
+}
+
+/* Texto hero encima de la imagen */
+.hero-text {
+  animation: fadeInUp 1.2s ease-out; 
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  max-width: 90%;
+}
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+
+.hero-text h1 { 
+  font-size: clamp(36px,6vw,64px); 
+  line-height:1.1; 
+  margin-bottom:16px; 
+  font-weight:800; 
+}
+.hero-text p { 
+  font-size:clamp(16px,2vw,24px); 
+  color:#f0f0f0; 
+}
+.hero-image-full::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* ---- Contenido general ---- */
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.hero{margin:36px 0;padding:28px;border:1px solid #23232a;border-radius:24px;background:radial-gradient(1200px 600px at 10% -10%,rgba(225,29,72,.18),transparent 60%),var(--card);box-shadow:0 25px 70px rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(28px,4vw,48px);line-height:1.1;margin:0 0 12px}
+.hero p{color:var(--muted);max-width:70ch}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:22px}
+.card{background:#141419;border:1px solid #24242b;border-radius:20px;padding:16px;min-height:160px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.card h3{margin:6px 0 8px;font-size:18px}
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;border:1px solid #333;background:#111;color:#ddd;font-size:12px}
+.gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin-top:10px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:16px;border:1px solid #2a2a30}
+form{margin-top:18px;display:grid;gap:12px}
+label{font-weight:600}
+input,select,textarea{width:100%;padding:12px 14px;border-radius:14px;background:#0f0f12;border:1px solid #2a2a31;color:#fefefe}
+textarea{min-height:120px}
+.row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.btn{padding:12px 16px;border-radius:14px;border:1px solid #2a2a31;background:linear-gradient(180deg,#17171c,#0e0e12);color:#fff;font-weight:700;cursor:pointer}
+.btn-primary{border-color:#3a0f18;background:linear-gradient(180deg,#d61c4a,#a70c33);box-shadow:0 10px 30px rgba(214,28,74,.25)}
+.footer{margin-top:36px;padding-top:16px;border-top:1px solid #212128;color:#9b9ba3;font-size:14px;text-align:center}
+.required{color:var(--primary)}
+.success,.error{padding:12px 14px;border-radius:12px}
+.success{background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35)}
+.error{background:rgba(225,29,72,.12);border:1px solid rgba(225,29,72,.35)}
+  </style>
+</head>
+<body>
+  <!-- Franja de navegación a ancho completo -->
+<header>
+   <div class="nav-bg">
+    <div class="header-content">
+      <div class="brand" style="text-align:center;">
+        <!-- Logo / Icono de tatuaje -->
+        <h1 class="studio-name" style="display:flex; align-items:center; justify-content:center; gap:10px; font-family:'Permanent Marker', cursive; font-size:50px; color:#e11d48; text-shadow: 3px 3px 0 #000;">
+          <i class="fas fa-pen-nib" style="color:#ff7f50; font-size:45px; text-shadow: 2px 2px #000;"></i>
+          <strong>Coyote's Tattoo</strong>
+        </h1>
+        <p class="tagline" style="font-family:'Shadows Into Light', cursive; font-size:24px; color:#ff7f50; text-shadow:1px 1px #000; margin-top:5px;">
+          Tatuajes con estilo y pasión
+        </p>
+      </div>
+      <a class="pill" href="/">Inicio</a>
+        <a class="pill" href="/servicios">Servicios</a>
+        <a class="pill" href="/galeria">Galería</a>
+        <a class="pill" href="/personal">Personal</a>
+        <a class="pill" href="/#citas">Citas</a>
+      </nav>
+    </div>
+  </div>
+
+
+
+<section class="hero-carousel swiper">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide"><img src="img/leo.jpg" alt="León"></div>
+    <div class="swiper-slide"><img src="img/coyote.jpg" alt="Coyote"></div>
+    <div class="swiper-slide"><img src="img/images34.jpg" alt="Tatuaje"></div>
+    <div class="swiper-slide"><img src="img/tatto25.jpg" alt="Tatuaje"></div>
+    <div class="swiper-slide"><img src="img/img2.jpg" alt="Cocodr"></div>
+  </div>
+
+ <!-- Paginación -->
+  <div class="swiper-pagination"></div>
+  <!-- Flechas de navegación opcional -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+</section>
+
+  <div class="container">
+   
+
+    <section class="hero" id="servicios">
+      <h1>Arte en piel con <span style="color:var(--primary)">seguridad</span> y <span style="color:var(--primary)">estilo</span></h1>
+      <p>Diseños personalizados, linework fino, blackwork y microrealismo. Esterilización profesional y materiales certificados. Agenda tu <strong>cita</strong> en línea en menos de 1 minuto.</p>
+      <div class="grid">
+        <div class="card"><span class="badge">Higiene</span><h3>Estándares sanitarios</h3><p>Técnicas y equipos con protocolos de esterilización (autoclave, agujas desechables).</p></div>
+        <div class="card"><span class="badge">Diseño</span><h3>Bocetos únicos</h3><p>Trabajamos tu idea hasta lograr un diseño que te represente.</p></div>
+        <div class="card"><span class="badge">Cuidado</span><h3>Aftercare guiado</h3><p>Recibirás una guía detallada para curación y mantenimiento.</p></div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1549049950-48d5887197e3?q=80&w=1200" alt="Tatuaje blackwork" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1548095115-45697eaf8157?q=80&w=1200" alt="Máquina de tatuaje" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1554797589-7241bb691973?q=80&w=1200" alt="Tinta y agujas" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1517341720795-006b95cf4b21?q=80&w=1200" alt="Tatuaje minimalista" loading="lazy" />
+      </div>
+    </section>
+
+    <section id="citas" class="hero">
+      <h2>Reserva tu cita</h2>
+      <p>Completa el formulario y confirma. Te enviaremos un correo de aviso y responderemos para coordinar fecha y detalles.</p>
+      <form id="appointmentForm" method="POST" action="/enviar-cita" novalidate>
+        <div class="row">
+          <div>
+            <label for="nombre">Nombre completo <span class="required">*</span></label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required minlength="2" maxlength="80" />
+          </div>
+          <div>
+            <label for="email">Email <span class="required">*</span></label>
+            <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="telefono">Teléfono (WhatsApp)</label>
+            <input id="telefono" name="telefono" type="tel" placeholder="+51 9xx xxx xxx" maxlength="25" />
+          </div>
+          <div>
+            <label for="estilo">Estilo deseado</label>
+            <select id="estilo" name="estilo">
+              <option>Blackwork</option>
+              <option>Linework fino</option>
+              <option>Microrealismo</option>
+              <option>Color</option>
+              <option>Otro</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="zona">Zona del cuerpo</label>
+            <input id="zona" name="zona" type="text" placeholder="Ej. antebrazo, clavícula" maxlength="60" />
+          </div>
+          <div>
+            <label for="tamano">Tamaño aproximado</label>
+            <select id="tamano" name="tamano">
+              <option>Pequeño</option>
+              <option>Mediano</option>
+              <option>Grande</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="descripcion">Descripción / Idea <span class="required">*</span></label>
+          <textarea id="descripcion" name="descripcion" placeholder="Cuéntame tu idea (incluye referencias si tienes)" required maxlength="1000"></textarea>
+        </div>
+        <div class="row">
+          <div>
+            <label for="fecha">Fecha preferida</label>
+            <input id="fecha" name="fecha" type="date" />
+          </div>
+          <div>
+            <label for="hora">Hora preferida</label>
+            <input id="hora" name="hora" type="time" />
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+        <div id="status" role="status" aria-live="polite" style="margin-top:8px"></div>
+      </form>
+    </section>
+
+    <div class="footer">
+      © <span id="year"></span> Margarita Ink — Lima, Perú. Todos los derechos reservados.
+    </div>
+  </div>
+
+  <script>
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('appointmentForm');
+    const status = document.getElementById('status');
+
+    function showMsg(type, text){
+      status.className = type === 'ok' ? 'success' : 'error';
+      status.textContent = text;
+    }
+
+    function isValidEmail(v){
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.textContent = '';
+
+      const data = Object.fromEntries(new FormData(form).entries());
+
+      if(!data.nombre || data.nombre.trim().length < 2){
+        return showMsg('err','Por favor, ingresa tu nombre.');
+      }
+      if(!data.email || !isValidEmail(data.email)){
+        return showMsg('err','Ingresa un email válido.');
+      }
+      if(!data.descripcion || data.descripcion.trim().length < 5){
+        return showMsg('err','Describe tu idea con un poco más de detalle.');
+      }
+
+      try{
+        const res = await fetch('/enviar-cita',{
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify(data)
+        });
+        const json = await res.json();
+        if(res.ok){
+          showMsg('ok','¡Listo! Tu solicitud fue enviada. Te escribiremos pronto.');
+          form.reset();
+        } else {
+          showMsg('err', json?.message || 'No se pudo enviar. Intenta más tarde.');
+        }
+      }catch(err){
+        showMsg('err','Error de red. Intenta nuevamente.');
+      }
+    });
+  </script>
+  <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+  const swiper = new Swiper('.hero-carousel', {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    effect: 'slide', // también puedes usar 'fade' para transición suave
+  });
+</script>
+
+</body>
+</html>`
